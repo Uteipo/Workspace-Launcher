@@ -3,6 +3,8 @@
 Современный десктопный лаунчер сценариев для Windows, написанный на Python с использованием библиотеки **CustomTkinter**. Позволяет в один клик переключить компьютер в игровой режим, подготовить рабочее пространство для разработки или управлять питанием и автозапуском системы.
 
 ---
+Workspace Launcher (Update) — улучшенная версия минималистичного лаунчера сценариев для Windows. Теперь с поддержкой горячих клавиш (Ctrl+V), надежной обработкой ошибок автозагрузки и возможностью создавать собственные карточки-сценарии. Сохраняет скорость, темный UI и простоту оригинала, но становится удобнее в использовании.
+
 
 ## Возможности
 
@@ -53,3 +55,6 @@ pyinstaller --noconsole --onefile --collect-all customtkinter "Workspace Launche
 
 # Workspace-Launcher
 Modern Windows scenario launcher built with Python &amp; CustomTkinter. Switch to High Performance gaming mode, launch dev tools, or manage Windows startup in one click.
+
+
+
